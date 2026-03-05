@@ -31,6 +31,7 @@
 #        Stephen Lyons, February 2018, updated March 2021 & October 2022   #
 #                                                                          #
 ############################################################################
+execute_process(COMMAND printenv)
 
 # Should be called before PROJECT.
 cmake_minimum_required(VERSION 3.25.1)
